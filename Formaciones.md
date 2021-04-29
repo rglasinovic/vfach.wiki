@@ -10,6 +10,8 @@
 ## 3.3.2. Wedge
 Wedge se define como el wingman posicionado de 30º a 60º detrás de la línea 3/9 del líder, 4,000 'a 6,000'
 atras (Figura 3.6).
+## Figure 3.6 Two-Ship Wedge
+![Figure%203.6%20Two-Ship%20Wedge.PNG](https://github.com/rglasinovic/vfach/blob/main/wiki/imagenes/Figure%203.6%20Two-Ship%20Wedge.PNG)
 
 ### Ventajas:
 * Líder está bien protegido en el área de las 6 en punto y es libre de maniobrar agresivamente.
@@ -21,8 +23,7 @@ atras (Figura 3.6).
 * Proporciona poca o ninguna protección a las seis en punto para el wingman.
 * Los cambios de lider, si son necesarios, son difíciles de ejecutar.
 
-## Figure 3.6 Two-Ship Wedge
-![Figure%203.6%20Two-Ship%20Wedge.PNG](https://github.com/rglasinovic/vfach/blob/main/wiki/imagenes/Figure%203.6%20Two-Ship%20Wedge.PNG)
+
 
 Fighting Wing
 Esta formación, volada con dos aeronaves, le da al piloto un cono de maniobra de 30º a 70º en popa de la línea.
