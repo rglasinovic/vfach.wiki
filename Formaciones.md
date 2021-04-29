@@ -22,6 +22,7 @@
 
 ![Figure%203.11%20Fluid%20Four%20Formation.PNG](https://github.com/rglasinovic/vfach/blob/main/wiki/imagenes/Figure%203.11%20Fluid%20Four%20Formation.PNG)
 
-![Figure%203.12%20Spread%20Four%20Formation.PNG](https://github.com/rglasinovic/vfach/blob/main/wiki/imagenes/Figure%203.12%20Spread%20Four%20Formation.PNG)
+## Figure 3.12 Spread Four Formation
+![Figure3.12SpreadFourFormation.PNG](https://github.com/rglasinovic/vfach/blob/main/wiki/imagenes/Figure3.12SpreadFourFormation.PNG)
 
 ![Figure%203.13%20Three%20Ship%20Vic.PNG](https://github.com/rglasinovic/vfach/blob/main/wiki/imagenes/Figure%203.13%20Three%20Ship%20Vic.PNG)
