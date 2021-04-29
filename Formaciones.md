@@ -48,3 +48,6 @@ El piloto mantendrá la distancia de la punta del ala durante todo el recorrido 
 se le indicará que asuma el liderazgo mientras continúa el despegue. Si alguno de los miembros del elemento debe
 abortar, el otro miembro debe continuar el despegue. En cualquier caso, el control direccional (permaneciendo en su
 lado de la pista) es esencial para evitar una colisión.
+
+Ejemplo de Imagen insertada.
+![Figure3.2-SixOClockVisualCoverage.PNG](https://github.com/rglasinovic/vfach/blob/main/wiki/imagenes/Figure3.2-SixOClockVisualCoverage.PNG)
