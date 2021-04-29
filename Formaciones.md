@@ -9,17 +9,35 @@
 
 ## 3.3.2. Wedge
 Wedge se define como el wingman posicionado de 30º a 60º detrás de la línea 3/9 del líder, 4,000 'a 6,000'
-atras (Figura 3.6). Las ventajas de la Wedge son que el líder está bien protegido en el área de las 6 en punto y
-es libre de maniobrar agresivamente. El acompañante puede cambiar de lado según sea necesario durante los giros. Él también puede
-cambiar de lado según sea necesario para evitar el terreno, los obstáculos o el clima, pero debe regresar al lado original a menos que sea
-autorizado por el líder. El líder de vuelo puede extender el espaciamiento de la formación a 12,000' (2 NM) para cumplir con situaciones o requisitos.
+atras (Figura 3.6).
 
-La desventaja más importante de la Wedge es que proporciona poca o ninguna protección a las seis en punto para
-el wingman. Los cambios de lider, si son necesarios, son difíciles de ejecutar.
+### Ventajas:
+* Líder está bien protegido en el área de las 6 en punto y es libre de maniobrar agresivamente.
+* El Wingman puede cambiar de lado según sea necesario durante los giros.
+* El Wingman también puede cambiar de lado según sea necesario para evitar el terreno, los obstáculos o el clima, pero debe regresar al lado original a menos que sea autorizado por el líder.
+* El líder de vuelo puede extender el espaciamiento de la formación a 12,000' (2 NM) para cumplir con situaciones o requisitos.
+
+### Desventaja:
+* Proporciona poca o ninguna protección a las seis en punto para el wingman.
+* Los cambios de lider, si son necesarios, son difíciles de ejecutar.
 
 ## Figure 3.6 Two-Ship Wedge
 ![Figure%203.6%20Two-Ship%20Wedge.PNG](https://github.com/rglasinovic/vfach/blob/main/wiki/imagenes/Figure%203.6%20Two-Ship%20Wedge.PNG)
 
+Fighting Wing
+Esta formación, volada con dos aeronaves, le da al piloto un cono de maniobra de 30º a 70º en popa de la línea.
+espaciamiento al corriente y lateral entre 500 'a 3000' (Figura 3.7). Número dos maniobras fuera de plomo con
+corte según sea necesario para mantener la posición. Esta formación se emplea en situaciones donde el máximo
+se desea un potencial de maniobra. Las arenas para usar incluyen mantener en un entorno táctico o
+maniobrar alrededor de obstáculos o nubes. Esta formación es empleada por elementos cuando vuelan el fluido cuatro.
+Ventajas:
+· La formación permite que el elemento mantenga la integridad del vuelo en condiciones climáticas marginales o en
+Terreno dificil.
+· Permite el tiempo de inactividad de la cabina para funciones administrativas cuando se encuentra en un escenario de baja amenaza donde
+no se requieren maniobras duras.
+Desventajas:
+· Cobertura deficiente o inexistente a las seis en punto.
+· Fácil detección de formación por amenaza única
 ## Figure 3.7 Fighting Wing
 ![Figure%203.7%20Fighting%20Wing.PNG](https://github.com/rglasinovic/vfach/blob/main/wiki/imagenes/Figure%203.7%20Fighting%20Wing.PNG)
 
