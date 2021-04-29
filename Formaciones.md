@@ -1,7 +1,7 @@
 # Chapter Three
 # FORMACIONES
 
-3.1. Formación básica
+## 3.1. Formación básica
 La disciplina de formación es esencial para la seguridad y el control de todos los vuelos de formación. La integridad de un
 La formación sólo se puede mantener cuando el líder tiene un conocimiento y control completos de las acciones de
 cada miembro de vuelo. El líder de vuelo informará las formaciones a volar y las responsabilidades de la formación.
